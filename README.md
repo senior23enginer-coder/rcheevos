@@ -79,3 +79,21 @@ These are in `rc_hash.h`.
   int rc_hash_generate_from_buffer(char hash[33], int console_id, uint8_t* buffer, size_t buffer_size);
   int rc_hash_generate_from_file(char hash[33], int console_id, const char* path);
 ```
+
+## Ficha del proyecto
+
+Biblioteca C para analizar y evaluar logros y marcadores de RetroAchievements.
+
+### Contenido
+
+- [test](./test), [src](./src), [include](./include), [validator](./validator), [test/Makefile](./test/Makefile), [validator/Makefile](./validator/Makefile), [test/lua/Makefile](./test/lua/Makefile).
+
+### Uso
+
+Consulta las instrucciones originales de compilación e instalación para esta revisión. Los requisitos dependen de la plataforma de destino.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/senior23enginer/rcheevos)
+- [Proyecto del que deriva](https://github.com/RetroAchievements/rcheevos)
+- Licencia de origen en [LICENSE](./LICENSE).
